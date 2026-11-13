@@ -1,5 +1,7 @@
 # Houdiscert Password Manager Frontend
-This is the frontend for the Houdiscert Package Manager. Currently the backend is still under review and preparation to be made public. You can currently access the Houdiscert Password Manager at <https://pm.houdiscert.com>.
+This is the frontend for the Houdiscert Package Manager. The backend is in a separate repository at <https://github.com/houdiscert/password-manager-backend>.
+
+An official instance of the password manager is hosted at <https://pm.houdiscert.com>.
 
 # Default Angular Thing
 > I'm keeping this here for now because why not</sub>
