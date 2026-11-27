@@ -18,12 +18,12 @@ export class PasswordGenForm {
     readonly show = model.required<boolean>();
     readonly generate = output<string>();
 
-    readonly lowercase = new FormControl(false);
-    readonly uppercase = new FormControl(false);
-    readonly numbers = new FormControl(false);
-    readonly symbols = new FormControl(false);
+    readonly lowercase = new FormControl(true);
+    readonly uppercase = new FormControl(true);
+    readonly numbers = new FormControl(true);
+    readonly symbols = new FormControl(true);
 
-    readonly length = new FormControl(0, [Validators.min(0)]);
+    readonly length = new FormControl(100, [Validators.min(0)]);
 
     readonly errorMessage = signal<string[] | null>(null);
 
